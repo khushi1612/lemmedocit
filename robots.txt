@@ -4,4 +4,4 @@ Disallow: /nogooglebot/
 User-agent: *
 Allow: /
 
-Sitemap: https://kiko1216.github.io/lemmedocit/sitemap.xml
+Sitemap: https://khushi1612.github.io/lemmedocit/sitemap.xml
