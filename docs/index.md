@@ -14,7 +14,7 @@ head:
 ---
 
 <head>
-<meta name="google-site-verification" content="SBUMPqcUI7CMJz6F-hzV2kLs_t9BZmQyLsOFmnP3Iuo" />
+<meta name="google-site-verification" content="ePIGY-UZagndCrw5s6keco9EutlrOx8aIRtyjR6Tk-c" />
 </head>
 
 # **Lemme Doc It - Technical Writing Blog**
