@@ -32,6 +32,7 @@ I have developed a way to systematize this scrutiny. I ask the following questio
 * Am I making any plausible-sounding false claims or statements? 
 
 I did encounter scenarios where the agent: 
+
 * Made claims that were unfounded.
 * Revealed the inner workings of a given feature that could expose potential vulnerabilities. 
 * Deduced a workflow that does not exist in the interface. 
