@@ -18,6 +18,8 @@ date:
 
 As the year ends, I reflect on how AI has drastically reshaped technical writing for me in the past year. 
 
+<!-- more -->
+
 In endless, innumerable conversations with Claude, I often noticed that context and accuracy were easily garbled. 
 
 Although agentic workflows have significantly quadrupled the speed at which I can *pump out* content, the quality of that content was often a subject of scrutiny. 
